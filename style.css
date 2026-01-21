@@ -1,0 +1,190 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #0f0f0f;
+  color: #fff;
+  font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo";
+}
+
+.hero {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero h1 {
+  font-size: 120px;
+  letter-spacing: 8px;
+}
+
+.section {
+  padding: 120px 8%;
+}
+
+.section.dark {
+  background: #151515;
+}
+
+.split {
+  display: flex;
+  align-items: center;
+  gap: 70px;
+}
+
+.split.reverse {
+  flex-direction: row-reverse;
+}
+
+.text {
+  flex: 1;
+}
+
+.text h2 {
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+.text p {
+  font-size: 18px;
+  line-height: 1.9;
+  color: #ddd;
+}
+
+.split img {
+  width: 38%; /* ⭐ 핵심 포인트 */
+  border-radius: 20px;
+}
+
+.center {
+  text-align: center;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 14px 32px;
+  border-radius: 30px;
+  background: #fff;
+  color: #000;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.btn.big {
+  font-size: 18px;
+  padding: 18px 44px;
+}
+
+.recommend {
+  margin-top: 30px;
+  font-size: 18px;
+  line-height: 2;
+  color: #ddd;
+}
+
+.dm-images {
+  margin-top: 40px;
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.dm-images img {
+  width: 240px;
+  border-radius: 16px;
+}
+
+.last-title {
+  font-size: 32px;
+  margin-bottom: 40px;
+}
+
+/* SCROLL ANIMATION */
+.reveal {
+  opacity: 0;
+  transform: translateY(80px);
+  transition: all 0.9s ease;
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* MOBILE */
+@media (max-width: 900px) {
+  .split,
+  .split.reverse {
+    flex-direction: column;
+  }
+
+  .split img {
+    width: 100%;
+  }
+}
+/* =====================
+   모바일 반응형
+===================== */
+@media (max-width: 768px) {
+
+  body {
+    font-size: 15px;
+  }
+
+  section {
+    padding: 80px 20px;
+  }
+
+  /* 사진 + 설명 영역 */
+  .content {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  /* 좌우 교차 무시하고 위아래로 */
+  .content.reverse {
+    flex-direction: column;
+  }
+
+  .content img {
+    width: 100%;
+    max-width: 100%;
+    border-radius: 14px;
+  }
+
+  .text {
+    width: 100%;
+    text-align: left;
+  }
+
+  h1 {
+    font-size: 42px;
+    letter-spacing: 2px;
+  }
+
+  h2 {
+    font-size: 26px;
+  }
+
+  p {
+    line-height: 1.7;
+  }
+
+  /* 버튼 크게 */
+  .btn {
+    width: 100%;
+    padding: 16px 0;
+    font-size: 16px;
+  }
+
+  /* 후기 이미지 */
+  .review img {
+    width: 100%;
+  }
+}
